@@ -1,4 +1,4 @@
-# 🏢 Sistema de Gestión de Turnos — Grupo 5
+# 🏢 Sistema de Gestión de Turnos —
 
 > **Análisis y Diseño de Sistemas II** — Facultad de Ingeniería, UNMdP  
 ---
